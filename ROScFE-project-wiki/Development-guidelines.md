@@ -3,7 +3,7 @@
 ## Revision history
 | Revision | date of issue | Contents      |
 | -------- | ------------- | ------------- |
-| 1.0      | 2019/mm/dd    | First edition |
+| 1.0      | 7/7/2020    | First edition |
 
 ## Table of Contents
 [[_TOC_]]
