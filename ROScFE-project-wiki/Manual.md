@@ -127,7 +127,7 @@ Figure 3-1 shows the directory structure
 
 Extract the cFE source code including the distributed conversion module. Figure 3-1 shows the directory structure when expanded.  
 
- ![](./image/manu-fig3-1.png)  
+![manu-fig3-1](https://user-images.githubusercontent.com/8406601/86781695-27e3ef00-c099-11ea-98a7-d29037ce8633.png)
 <div style="text-align: center;">
 Fig. 3-1  CFE source code directory structure including conversion module  
 </div>
@@ -136,7 +136,7 @@ Fig. 3-1  CFE source code directory structure including conversion module
 ### 3.2. Source code conversion procedure
 Expand the distributed CFS converter. The file structure when expanded is shown below. It should be noted that although there are other files besides those shown below, the files need not be changed or executed on the user side, and thus will be omitted.  
 
-![](./image/manu-fig3-2.png)  
+![manu-fig3-2](https://user-images.githubusercontent.com/8406601/86781718-2f0afd00-c099-11ea-9cb8-830f19576d32.png)
 <div style="text-align: center;">
 Fig. 3-2 CFS converter file structure  
 </div>
@@ -180,7 +180,7 @@ Msg msg_id: Specify the message ID to publish / subscribe on the cFE relay appli
 
 When the CFS converter is used, the directory of the ROS node to be converted is shown in red frame below. The directory inside the red frame is searched recursively, and all files are converted. All the converted files are stored under the "src" directory in Fig 3-3.
 
-![](./image/manu-fig3-3.png)  
+![manu-fig3-3](https://user-images.githubusercontent.com/8406601/86781737-33371a80-c099-11ea-9462-ee06711f5504.png)
 <div style="text-align: center;">
 Fig. 3-3 ROS node conversion target  
 </div>
@@ -224,7 +224,7 @@ Change the file in the following path to configure the ported ROS node that is s
 An example of the change is shown in Figure 4-1. Below is an example of adding a ROS/cFE conversion module.
 
 
-![](./image/manu-fig4-1.png)  
+![manu-fig4-1](https://user-images.githubusercontent.com/8406601/86781753-37633800-c099-11ea-8f0e-a98a85291324.png)
 <div style="text-align: center;">
 Fig. 4-1 Example of changing cfe_es_startup.scr 
 </div>
