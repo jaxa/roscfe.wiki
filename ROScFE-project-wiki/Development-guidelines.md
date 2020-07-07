@@ -114,14 +114,14 @@ The ROS functions supported by the ROS/cFE conversion module are shown below.
 
 Table 4-2 List of supported functions
 
- ![](./image/guid_table4-2.png)  
+![guid_table4-2](https://user-images.githubusercontent.com/8406601/86781574-0aaf2080-c099-11ea-8746-a833ffd44364.png)
 
 ### 4.3. Topic / Message Type
 The topic / message types supported by the ROS/cFE conversion module are shown below.
 
 Table 4-3 Supported topics / message types
 
- ![](./image/guid_table4-3.png)  
+![guid_table4-3](https://user-images.githubusercontent.com/8406601/86781654-1d295a00-c099-11ea-9587-b077e5a04e57.png)
 
 ### 4.4. ROS Package
 The ROS package supported by the ROS/cFE conversion module is only part of tf.
