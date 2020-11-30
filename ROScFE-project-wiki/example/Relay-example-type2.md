@@ -4,7 +4,8 @@
 
 ### Configuration
 
-![configuration](../image/relay_type2.png "configuration")
+![configuration](https://github.com/jaxa/roscfe/ROScFE-project-wiki/image/relay_type2.png "configuration")
+
 
 ### Setup environment
 
