@@ -4,6 +4,7 @@
 | Revision | date of issue | Contents      |
 | -------- | ------------- | ------------- |
 | 1.0      | 7/7/2020      | First edition |
+| 1.1      | 11/25/2020      | Added examples, ROS-melodic support |
 
 ## Table of Contents
 [[_TOC_]]
@@ -68,7 +69,7 @@ The required libraries are shown below.
 * libstdc ++ 6-4.7-dev: i386
 
 #### 2.1.2. ROS
-ROS kinetic is required.  
+ROS kinetic or melodic is required.  
 
 #### 2.1.3. CFE
 ##### 2.1.3.1. OSAL
@@ -84,32 +85,56 @@ The development language is C++.
 
 ### 2.2. Environment construction
 #### 2.2.1. ROS environment construction procedure
-The procedure for installing ROS kinetic is shown below.  
-[http://wiki.ros.org/ja/kinetic/Installation/Ubuntu](http://wiki.ros.org/ja/kinetic/Installation/Ubuntu)
+##### 2.2.1.1. ROS kinetic
+The procedure for installing ROS kinetic is shown below.
+Reference URL: http://wiki.ros.org/kinetic/Installation/Ubuntu
 
-Execute the following commands.
+Execute the following command.
 ```
 # sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
-# sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116 
-# sudo apt-get update
-# sudo apt-get install ros-kinetic-desktop-full
+# sudo apt-key adv --keyserver 'hkp://ha.pool.sks-keyservers.net:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
+# sudo apt update
+# sudo apt install ros-kinetic-desktop-full
 ```
 
-Execute the following commands to perform initialization.  
-```
-# sudo rosdep init
-# rosdep update
-```
-
-Execute the following commands to configure ROS.
+Execute the following command to configure ROS.
 ```
 # echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc
 # source ~/.bashrc
 ```
 
-Execute the following commands to perform rosinstall.
+Execute the following command to perform rosinstall order.
 ```
+# sudo apt install python-rosdep python-rosinstall python-rosinstall-generator python-wstool build-essential
 # sudo apt-get install python-rosinstall
+# sudo rosdep init
+# rosdep update
+```
+
+##### 2.2.1.2. ROS melodic
+The procedure for installing ROS melodic is shown below.
+Reference URL: http://wiki.ros.org/melodic/Installation/Ubuntu
+
+Execute the following command.
+```
+# sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+# sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
+# sudo apt update
+# sudo apt install ros-melodic-desktop-full
+```
+
+Execute the following command to configure ROS.
+```
+# echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
+# source ~/.bashrc
+```
+
+Execute the following command to perform rosinstall order.
+```
+# sudo apt install python-rosdep python-rosinstall python-rosinstall-generator python-wstool build-essential
+# sudo apt install python-rosdep
+# sudo rosdep init
+# rosdep update
 ```
 
 #### 2.2.2. CFE environment construction procedure
@@ -267,6 +292,17 @@ The execution procedure of the ported ROS node and the cFE-side relay applicatio
 7. Move to [cFE source code] / build / cpu1 / exe
 8. Execute "sudo su"
 9. Execute "./core-linux.bin"
+
+
+## 6. Examples
+* [Type1: ROS->cFE Relay](https://github.com/jaxa/roscfe/wiki/example/Relay-example-type1)
+
+* [Type2: cFE->ROS Relay](https://github.com/jaxa/roscfe/wiki/example/Relay-example-type2)
+
+* [Type3: ROS->cFE Relay (Multiple topic)](https://github.com/jaxa/roscfe/wiki/example/Relay-example-type3)
+
+* [Type4: ROS<->cFE Mutual Relay](https://github.com/jaxa/roscfe/wiki/example/Relay-example-type4)
+
 
 <div style="text-align: right;">
 that's all

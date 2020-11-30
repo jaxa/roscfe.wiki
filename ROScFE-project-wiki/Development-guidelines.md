@@ -43,7 +43,7 @@ The required libraries are shown below.
 * libstdc ++ 6-4.7-dev: i386
 
 #### 3.1.2. ROS
-The version of ROS used is kinetic.
+The version of ROS used is kinetic or melodic.
 
 #### 3.1.3. CFE
 ##### 3.1.3.1. OSAL
@@ -59,20 +59,16 @@ The development language is C ++.
 
 ### 3.2. Environment construction
 #### 3.2.1. ROS environment construction procedure
+##### 3.2.1.1. ROS kinetic
 The procedure for installing ROS kinetic is shown below.
-Reference URL: http://wiki.ros.org/ja/kinetic/Installation/Ubuntu
+Reference URL: http://wiki.ros.org/kinetic/Installation/Ubuntu
 
 Execute the following command.
 ```
 # sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
-# sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116 
-# sudo apt-get update
-# sudo apt-get install ros-kinetic-desktop-full
-```
-Execute the following command to perform initialization.
-```
-# sudo rosdep init
-# rosdep update
+# sudo apt-key adv --keyserver 'hkp://ha.pool.sks-keyservers.net:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
+# sudo apt update
+# sudo apt install ros-kinetic-desktop-full
 ```
 
 Execute the following command to configure ROS.
@@ -83,7 +79,36 @@ Execute the following command to configure ROS.
 
 Execute the following command to perform rosinstall order.
 ```
+# sudo apt install python-rosdep python-rosinstall python-rosinstall-generator python-wstool build-essential
 # sudo apt-get install python-rosinstall
+# sudo rosdep init
+# rosdep update
+```
+
+##### 3.2.1.2. ROS melodic
+The procedure for installing ROS melodic is shown below.
+Reference URL: http://wiki.ros.org/melodic/Installation/Ubuntu
+
+Execute the following command.
+```
+# sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+# sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
+# sudo apt update
+# sudo apt install ros-melodic-desktop-full
+```
+
+Execute the following command to configure ROS.
+```
+# echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
+# source ~/.bashrc
+```
+
+Execute the following command to perform rosinstall order.
+```
+# sudo apt install python-rosdep python-rosinstall python-rosinstall-generator python-wstool build-essential
+# sudo apt install python-rosdep
+# sudo rosdep init
+# rosdep update
 ```
 
 #### 3.2.2. CFE environment construction procedure
