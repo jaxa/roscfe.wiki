@@ -12,7 +12,7 @@ Follow ["Environment construction" in Manual](https://github.com/jaxa/roscfe/wik
 
 
 ### Generate relay app/node
-1. Edit the following “roscfe/config.ini” file according to the worker's environment.
+1. Edit the following “roscfe/cfs_converter/config.ini” file according to the worker's environment.
 
     ```
     [setting]

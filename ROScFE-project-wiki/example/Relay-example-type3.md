@@ -12,7 +12,7 @@ Follow ["Environment construction" in Manual](https://github.com/jaxa/roscfe/wik
 
 
 ### Generate relay app/node
-1. Edit the following “roscfe/config.ini” file according to the worker's environment.
+1. Edit the following “roscfe/cfs_converter/config.ini” file according to the worker's environment.
 
     ```
     [setting]
@@ -145,7 +145,7 @@ Follow ["Environment construction" in Manual](https://github.com/jaxa/roscfe/wik
     cp -r /home/yuyuqq/roscfe/tutorial/ros_cfe_relay/type3/cfe/build/cpu1/Makefile /home/yuyuqq/cFE-6.5.0-OSS-release/build/cpu1/ 
     ```
 
-10. Copy the "cfe_es_startup.scr" from "roscfe/tutorial/ros_cfe_relay/type3/cfe/build/cpu3/exe/cfe_es_startup.scr" to cFE "build/cpu1/exe" directory.
+10. Copy the "cfe_es_startup.scr" from "roscfe/tutorial/ros_cfe_relay/type3/cfe/build/cpu1/exe/cfe_es_startup.scr" to cFE "build/cpu1/exe" directory.
 
     Example)
     ```
